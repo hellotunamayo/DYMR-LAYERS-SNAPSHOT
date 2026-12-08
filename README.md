@@ -6,11 +6,11 @@ SwiftUI 기반 iOS 앱으로 구현된 동양미래대학교 시각디자인과 
 
 | | 디자이너 | 영어명 | 이메일 | 프로젝트 |
 |---|---|---|---|---|
-| ![songyi](./assets/songyi.png) | 김송이 | Kim Songyi | son***@gmail.com | 일광전구 리브랜딩, MYRIAD |
-| ![songyi](./assets/shinhee.png) | 김신희 | Kim Shinhee | shi***@naver.com | 리빈스튜디오, 클릭 |
-| ![songyi](./assets/jihwan.png) | 유지환 | Yoo Jihwan | yoo***@gmail.com | MADMAX, Lucky# |
-| ![songyi](./assets/hanbi.png) | 이한비 | Lee Hanbi | lhb***@naver.com | Sorosi, 동양미래대학교 시각디자인과 졸업전시 도록 |
-| ![songyi](./assets/sumin.png) | 정수민 | Jung Sumin | sum***@gmail.com | Natuur Rebranding, 심야통신 (00.0 MHz) |
+| ![songyi](./assets/songyi2.png) | 김송이 | Kim Songyi | son***@gmail.com | 일광전구 리브랜딩, MYRIAD |
+| ![songyi](./assets/shinhee2.png) | 김신희 | Kim Shinhee | shi***@naver.com | 리빈스튜디오, 클릭 |
+| ![songyi](./assets/jihwan2.png) | 유지환 | Yoo Jihwan | yoo***@gmail.com | MADMAX, Lucky# |
+| ![songyi](./assets/hanbi2.png) | 이한비 | Lee Hanbi | lhb***@naver.com | Sorosi, 동양미래대학교 시각디자인과 졸업전시 도록 |
+| ![songyi](./assets/sumin2.png) | 정수민 | Jung Sumin | sum***@gmail.com | Natuur Rebranding, 심야통신 (00.0 MHz) |
 
 ## 지도교수
 
